@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sdbplantains.com/sitemap.xml
